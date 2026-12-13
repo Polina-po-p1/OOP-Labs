@@ -1,0 +1,18 @@
+# Папки Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+
+# Файлы компиляции
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.suo
+*.user
+*.cache
+
+# Файлы результатов
+result.txt
